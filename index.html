@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://shift-yen.pages.dev/">
 <meta name="google-site-verification" content="ldJe9f6PhRv8bnPN9nav450M-7zvJVOCgRpXdodH51c" />
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9232596735095816" crossorigin="anonymous"></script>
-</head>
+<style>#quality-extra label{display:block;margin:.7rem 0}#quality-extra input:not([type=checkbox]),#quality-extra textarea{display:block;max-width:100%;box-sizing:border-box;font-size:16px;padding:.55rem}#quality-extra input:focus-visible,#quality-extra textarea:focus-visible{outline:2px solid currentColor;outline-offset:2px}#quality-extra fieldset{min-width:0}#quality-extra p{line-height:1.7}@media(max-width:600px){#quality-extra{padding:.8rem}#quality-extra input:not([type=checkbox]),#quality-extra textarea{width:100%}}</style></head>
 <body>
 <header>シフト概算</header>
 <main>
@@ -31,8 +31,8 @@
 <h2>使い方と計算・入力のルール</h2>
 <p>深夜帯は22時から翌5時で計算します。時給と上乗せ率は勤務先に合わせて入力してください。結果は1シフト分の概算です。残業手当・交通費・税金などは計算に含みません。</p>
 </section>
-</main>
-<footer>入力内容はブラウザ内で処理し、このページから外部に送信しません。 <a href="/privacy">プライバシー</a></footer>
+<section id="quality-extra" style="margin:2rem 0;padding:1rem;border:1px solid currentColor;border-radius:12px;overflow-wrap:anywhere"><h2>複数シフトの月間給与の見積もり</h2><p>例えば時給1,200円で22時から翌2時まで休憩なし、深夜上乗せ25%と仮定すると4時間×1,500円＝6,000円です。実際の賃金は勤務条件や法令によって異なり、残業などは別途確認してください。</p><label>各シフトの概算給与（1行に1件、円）<textarea id="monthly-extra" rows="4" placeholder="6000&#10;7200&#10;4800"></textarea></label><p id="monthly-result" aria-live="polite"></p><script>(()=>{const t=document.getElementById('monthly-extra'),o=document.getElementById('monthly-result');function run(){const a=t.value.split(/\n/).map(x=>x.trim()).filter(Boolean);o.textContent=a.some(x=>!/^\d+$/.test(x))?'半角の整数を1行ずつ入力してください':a.length+' シフト / 合計 '+a.reduce((s,x)=>s+Number(x),0).toLocaleString('ja-JP')+' 円'}t.addEventListener('input',run);run()})();</script><p><small>入力例は説明用であり、実測・販売情報ではありません。</small></p></section></main>
+<footer>入力内容はブラウザ内で処理し、このページから外部に送信しません。 <a href="/privacy">プライバシー</a><div><a href="/about.html">運営方針・使い方</a></div></footer>
 <script>
 'use strict';
 const form = document.querySelector('#tool');
